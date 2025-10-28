@@ -1,0 +1,538 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JAI KUMAR MALLAH - Interactive Portfolio</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <!-- Add loading screen CSS -->
+    <link rel="stylesheet" href="css/loading.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Rajdhani:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <!-- Loading Screen -->
+    <div class="loading-screen" id="loadingScreen">
+        <div class="loading-grid"></div>
+        <div class="loading-particles"></div>
+
+        <!-- Animated Shapes -->
+        <div class="animated-shape"></div>
+        <div class="animated-shape-2"></div>
+        <div class="animated-shape-3"></div>
+
+        <div class="loading-content">
+            <div class="loading-logo">JAI KUMAR</div>
+            <div class="loading-subtitle">Portfolio Loading</div>
+            <div class="loading-bar-container">
+                <div class="loading-progress" id="loadingProgress"></div>
+            </div>
+            <div class="loading-text" id="loadingText">Please Wait</div>
+            <div class="loading-percentage" id="loadingPercentage">0%</div>
+            <div class="loading-dots">
+                <div class="loading-dot"></div>
+                <div class="loading-dot"></div>
+                <div class="loading-dot"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <span class="logo-text">JAI KUMAR</span>
+                <span class="logo-subtitle">MALLAH</span>
+            </div>
+            <ul class="nav-menu" id="nav-menu">
+                <li class="nav-item">
+                    <a href="#home" class="nav-link">HOME</a>
+                </li>
+                <li class="nav-item">
+                    <a href="resume.html" class="nav-link">RESUME</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#about" class="nav-link">ABOUT</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#education" class="nav-link">EDUCATION</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#experience" class="nav-link">EXPERIENCE</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#projects" class="nav-link">PROJECTS</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#skills" class="nav-link">SKILLS</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#contact" class="nav-link">CONTACT</a>
+                </li>
+                <!-- Removed the DOWNLOAD CV button -->
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-background">
+            <div class="neon-grid"></div>
+            <div class="floating-particles"></div>
+        </div>
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1 class="hero-title">
+                    <span class="glitch" data-text="JAI KUMAR">JAI KUMAR</span>
+                    <span class="glitch" data-text="MALLAH">MALLAH</span>
+                </h1>
+                <p class="hero-subtitle">Web Developer | Video Editor | BTech Electronics & Communication</p>
+                <div class="hero-description">
+                    <p>Passionate about creating engaging, user-focused digital experiences with 6 months of experience
+                        in video editing and cinematography.</p>
+                </div>
+                <div class="hero-buttons">
+                    <a href="#contact" class="btn btn-primary">
+                        <span>GET IN TOUCH</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                    <a href="#projects" class="btn btn-secondary">
+                        <span>VIEW PROJECTS</span>
+                        <i class="fas fa-eye"></i>
+                    </a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="profile-container">
+                    <!-- Orbital rings -->
+                    <div class="profile-orbital"></div>
+                    <div class="profile-orbital"></div>
+                    <div class="profile-orbital"></div>
+
+                    <!-- Background glow -->
+                    <div class="profile-glow"></div>
+
+                    <!-- Animated border -->
+                    <div class="profile-border"></div>
+
+                    <!-- Profile image -->
+                    <img src="images/profile.png" alt="Jai Kumar Mallah" class="profile-img">
+
+                    <!-- Pulse effect -->
+                    <div class="profile-pulse"></div>
+
+                    <!-- Sparkle effects -->
+                    <div class="profile-sparkle"></div>
+                    <div class="profile-sparkle"></div>
+                    <div class="profile-sparkle"></div>
+                    <div class="profile-sparkle"></div>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="scroll-line"></div>
+            <span>SCROLL</span>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">
+                <span class="title-number">01</span>
+                ABOUT ME
+            </h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p class="about-intro">Hello! I'm Jai Kumar Mallah, a passionate Web Developer and Video Editor with
+                        expertise in creating engaging digital experiences.</p>
+                    <div class="about-details">
+                        <div class="detail-item">
+                            <span class="detail-label">Name:</span>
+                            <span class="detail-value">Jai Kumar Mallah</span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="detail-label">Age:</span>
+                            <span class="detail-value">20 Years</span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="detail-label">Location:</span>
+                            <span class="detail-value">Pichhri North, Ganj, Bokaro, Jharkhand</span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="detail-label">Education:</span>
+                            <span class="detail-value">BTech Electronics & Communication</span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="detail-label">Languages:</span>
+                            <span class="detail-value">English, Hindi</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-stats">
+                    <div class="stat-item">
+                        <span class="stat-number" data-target="6">0</span>
+                        <span class="stat-label">Months Experience</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number" data-target="94">0</span>
+                        <span class="stat-label">10th Grade %</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number" data-target="84">0</span>
+                        <span class="stat-label">12th Grade %</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number" data-target="5">0</span>
+                        <span class="stat-label">Major Projects</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" class="education">
+        <div class="container">
+            <h2 class="section-title">
+                <span class="title-number">02</span>
+                EDUCATION
+            </h2>
+            <div class="education-timeline">
+                <div class="timeline-item" data-aos="fade-up">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-year">2019 - 2020</div>
+                        <h3>10th Grade</h3>
+                        <p class="institution">GURU GOBIND SINGH PUBLIC SCHOOL</p>
+                        <p class="board">CENTRAL BOARD OF SECONDARY EDUCATION</p>
+                        <div class="percentage">94%</div>
+                    </div>
+                </div>
+                <div class="timeline-item" data-aos="fade-up" data-aos-delay="200">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-year">2021 - 2022</div>
+                        <h3>12th Grade</h3>
+                        <p class="institution">GURU GOBIND SINGH PUBLIC SCHOOL</p>
+                        <p class="board">CENTRAL BOARD OF SECONDARY EDUCATION</p>
+                        <div class="percentage">84.60%</div>
+                    </div>
+                </div>
+                <div class="timeline-item" data-aos="fade-up" data-aos-delay="400">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-year">Present</div>
+                        <h3>BTech - Electronics & Communication Engineering</h3>
+                        <p class="institution">Current Student</p>
+                        <p class="board">Roll No: BTECH/15170/23</p>
+                        <div class="percentage">Ongoing</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="experience">
+        <div class="container">
+            <h2 class="section-title">
+                <span class="title-number">03</span>
+                EXPERIENCE & INTERNSHIPS
+            </h2>
+            <div class="experience-grid">
+                <div class="exp-card" data-aos="zoom-in">
+                    <div class="exp-header">
+                        <h3>CCL Intern</h3>
+                        <span class="exp-period">Jul 07, 2025 - Aug 07, 2025</span>
+                    </div>
+                    <p class="exp-description">Work as an intern in CCL B&K Area and gain practical knowledge of ECE for
+                        CCL.</p>
+                    <div class="exp-skills">
+                        <span class="skill-tag">Practical Training</span>
+                        <span class="skill-tag">ECE</span>
+                    </div>
+                </div>
+
+                <div class="exp-card" data-aos="zoom-in" data-aos-delay="200">
+                    <div class="exp-header">
+                        <h3>Steel Authority of India Limited (SAIL)</h3>
+                        <span class="exp-period">May 19, 2025 - Jun 14, 2025</span>
+                    </div>
+                    <p class="exp-description">Vocational training under Y.S REDDY (Senior manager). Team Size: 3</p>
+                    <div class="exp-skills">
+                        <span class="skill-tag">Vocational Training</span>
+                        <span class="skill-tag">Team Management</span>
+                        <span class="skill-tag">Industrial Experience</span>
+                    </div>
+                </div>
+
+                <div class="exp-card" data-aos="zoom-in" data-aos-delay="400">
+                    <div class="exp-header">
+                        <h3>Video Editor - Megapixels</h3>
+                        <span class="exp-period">Dec 01, 2023 - Jul 01, 2025</span>
+                    </div>
+                    <p class="exp-description">Responsible video editing and cinematography for various events in
+                        college and social media.</p>
+                    <div class="exp-skills">
+                        <span class="skill-tag">Video Editing</span>
+                        <span class="skill-tag">Cinematography</span>
+                        <span class="skill-tag">Creative Content</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <h2 class="section-title">
+                <span class="title-number">04</span>
+                PROJECTS & CERTIFICATIONS
+            </h2>
+            <div class="projects-grid">
+                <div class="project-card" data-aos="flip-left">
+                    <div class="project-icon">
+                        <i class="fas fa-code"></i>
+                    </div>
+                    <h3>HP Certification</h3>
+                    <p class="project-period">Jul 15, 2025 - Jul 15, 2025</p>
+                    <p>Completed a virtual concert of AI for beginners on 15th of july 2025 and received a certified
+                        Certificate from Deputy Director - UP Parasanna.</p>
+                    <div class="project-tech">
+                        <span>AI</span>
+                        <span>Machine Learning</span>
+                    </div>
+                </div>
+
+                <div class="project-card" data-aos="flip-left" data-aos-delay="200">
+                    <div class="project-icon">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <h3>TATA Data Visualization</h3>
+                    <p class="project-period">Jul 04, 2025 - Jul 04, 2025</p>
+                    <p>Completed TATA Data Visualization - Empowering Business with Effective Insights on 4th of july
+                        2025 and received a certified Certificate from CEO co-founder at Forage.</p>
+                    <div class="project-tech">
+                        <span>Data Analysis</span>
+                        <span>Visualization</span>
+                    </div>
+                </div>
+
+                <div class="project-card" data-aos="flip-left" data-aos-delay="400">
+                    <div class="project-icon">
+                        <i class="fas fa-laptop-code"></i>
+                    </div>
+                    <h3>Deloitte Technology</h3>
+                    <p class="project-period">Jul 04, 2025 - Jul 04, 2025</p>
+                    <p>Completed Deloitte Technology Job Simulation on 4th of July 2025 and received a certified
+                        Certificate from chief human resources officer, Deloitte.</p>
+                    <div class="project-tech">
+                        <span>Technology</span>
+                        <span>Simulation</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills">
+        <div class="container">
+            <h2 class="section-title">
+                <span class="title-number">05</span>
+                SKILLS & EXPERTISE
+            </h2>
+            <div class="skills-content">
+                <div class="skills-categories">
+                    <div class="skill-category" data-aos="fade-right">
+                        <h3>Technical Skills</h3>
+                        <div class="skill-list">
+                            <div class="skill-item">
+                                <span class="skill-name">Web Development</span>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" data-width="85"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <span class="skill-name">Video Editing</span>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" data-width="90"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <span class="skill-name">Python</span>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" data-width="75"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <span class="skill-name">C++</span>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" data-width="80"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <span class="skill-name">JavaScript</span>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" data-width="70"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="skill-category" data-aos="fade-left">
+                        <h3>Soft Skills</h3>
+                        <div class="soft-skills">
+                            <div class="soft-skill-item">
+                                <i class="fas fa-users"></i>
+                                <span>Communication</span>
+                            </div>
+                            <div class="soft-skill-item">
+                                <i class="fas fa-handshake"></i>
+                                <span>Teamwork & Collaboration</span>
+                            </div>
+                            <div class="soft-skill-item">
+                                <i class="fas fa-crown"></i>
+                                <span>Leadership</span>
+                            </div>
+                            <div class="soft-skill-item">
+                                <i class="fas fa-lightbulb"></i>
+                                <span>Problem Solving</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="expertise-section" data-aos="fade-up">
+                    <h3>Areas of Expertise</h3>
+                    <p>A skilled video editor with expertise in DaVinci Resolve, CapCut, and Filmora. I specialize in
+                        creating engaging content, from color grading and effects in DaVinci to quick, creative edits in
+                        CapCut and Filmora.</p>
+                    <div class="expertise-tags">
+                        <span class="expertise-tag">DaVinci Resolve</span>
+                        <span class="expertise-tag">CapCut</span>
+                        <span class="expertise-tag">Filmora</span>
+                        <span class="expertise-tag">Color Grading</span>
+                        <span class="expertise-tag">Audio Editing</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">
+                <span class="title-number">06</span>
+                GET IN TOUCH
+            </h2>
+            <div class="contact-content">
+                <div class="contact-info" data-aos="fade-right">
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4>Email</h4>
+                            <p>jaimallah80@gmail.com</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h4>Phone</h4>
+                            <p>+91 8873980490</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h4>Location</h4>
+                            <p>Pichhri North, VIII - pichhri, Ganj, Bokaro, Jharkhand, India - 829144</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fab fa-whatsapp"></i>
+                        <div>
+                            <h4>WhatsApp</h4>
+                            <p>8873980490</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fab fa-linkedin"></i>
+                        <div>
+                            <h4>LinkedIn</h4>
+                            <a
+                                href="https://www.linkedin.com/in/jai-kumar-b1b428190?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_contact_details%3B6cTBDCART8q2gaFRVegxgQ%3D%3D">LinkedIn
+                                Profile</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact-form" data-aos="fade-left">
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <input type="text" id="name" name="name" placeholder="Your Name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" name="email" placeholder="Your Email" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="text" id="subject" name="subject" placeholder="Subject" required>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="message" name="message" placeholder="Your Message" rows="6"
+                                required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">
+                            <span>Send Message</span>
+                            <i class="fas fa-paper-plane"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-text">
+                    <p>&copy; 2025 Jai Kumar Mallah. All rights reserved.</p>
+                </div>
+                <div class="social-links">
+                    <a href="https://www.linkedin.com/in/jai-kumar-01bz610190/" target="_blank">
+                        <i class="fab fa-linkedin"></i>
+                    </a>
+                    <a href="https://wa.me/8873980490" target="_blank">
+                        <i class="fab fa-whatsapp"></i>
+                    </a>
+                    <a href="mailto:jaikumar@gmail.com">
+                        <i class="fas fa-envelope"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <!-- Add loading screen JS -->
+    <script src="js/loading.js"></script>
+    <script src="js/main.js"></script>
+</body>
+
+</html>
